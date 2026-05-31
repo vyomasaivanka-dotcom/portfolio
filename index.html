@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vanka Vyomasai | Portfolio</title>
+<style>
+body{font-family:Arial,sans-serif;margin:0;background:#f4f8ff;color:#222}
+header{background:#1565c0;color:white;padding:60px 20px;text-align:center}
+section{max-width:900px;margin:auto;padding:30px 20px}
+.card{background:white;padding:20px;border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,.1);margin-bottom:20px}
+a{color:#1565c0;text-decoration:none}
+footer{text-align:center;padding:20px;background:#1565c0;color:white}
+button{padding:10px 15px;border:none;border-radius:8px;cursor:pointer}
+.dark{background:#121212;color:#eee}
+.dark .card{background:#1e1e1e;color:#eee}
+</style>
+</head>
+<body>
+<header>
+<h1>Vanka Vyomasai</h1>
+<h3>Student at Sai University</h3>
+<button onclick="toggleMode()">Toggle Dark Mode</button>
+</header>
+
+<section>
+<div class="card">
+<h2>About Me</h2>
+<p>I am a second-year student at Sai University. I am working on Python projects and developing my own website while continuously improving my programming and data science skills.</p>
+</div>
+
+<div class="card">
+<h2>Education</h2>
+<p>Sai University<br>Expected Graduation: 2029</p>
+</div>
+
+<div class="card">
+<h2>Contact</h2>
+<p>Email: <a href="mailto:vyomasaivanka@gmail.com">vyomasaivanka@gmail.com</a></p>
+<p>Location: Chennai, India</p>
+<p>GitHub: <a href="https://github.com/vyomasaivanka-dotcom" target="_blank">GitHub Profile</a></p>
+<p>LinkedIn: <a href="https://www.linkedin.com/in/vyomasai-vanka-035086377/" target="_blank">LinkedIn Profile</a></p>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Vanka Vyomasai</p>
+</footer>
+
+<script>
+function toggleMode(){
+document.body.classList.toggle('dark');
+}
+</script>
+</body>
+</html>
